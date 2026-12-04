@@ -1,0 +1,12 @@
+{
+  "schemaVersion": 1,
+  "datasetId": "hand-designed-negative",
+  "templateVersion": "builtin-v1",
+  "samples": [
+    {"sampleId":"frozen-scribble","sourceGroupId":"frozen-scribble","origin":"synthetic","split":"regression","participantId":"synthetic","sessionId":"frozen","deviceLabel":"manual coordinates","pointerType":"unknown","truthId":null,"targetId":"zigzag_z","strokes":[[{"x":41,"y":78,"t":0},{"x":96,"y":13,"t":25},{"x":26,"y":39,"t":43},{"x":87,"y":102,"t":65},{"x":30,"y":94,"t":80},{"x":120,"y":39,"t":98},{"x":56,"y":111,"t":130},{"x":78,"y":23,"t":142}]]},
+    {"sampleId":"frozen-short-line","sourceGroupId":"frozen-short-line","origin":"synthetic","split":"regression","participantId":"synthetic","sessionId":"frozen","deviceLabel":"manual coordinates","pointerType":"unknown","truthId":"line_h","targetId":"line_h","strokes":[[{"x":52,"y":70,"t":0},{"x":80,"y":72,"t":19}]]},
+    {"sampleId":"frozen-parallel-x","sourceGroupId":"frozen-parallel-x","origin":"synthetic","split":"regression","participantId":"synthetic","sessionId":"frozen","deviceLabel":"manual coordinates","pointerType":"unknown","truthId":null,"targetId":"cross_x","strokes":[[{"x":10,"y":10,"t":0},{"x":90,"y":80,"t":70}],[{"x":15,"y":40,"t":100},{"x":87,"y":100,"t":160}]]},
+    {"sampleId":"frozen-v-versus-caret","sourceGroupId":"frozen-v-versus-caret","origin":"synthetic","split":"regression","participantId":"synthetic","sessionId":"frozen","deviceLabel":"manual coordinates","pointerType":"unknown","truthId":"v","targetId":"caret","strokes":[[{"x":15,"y":17,"t":0},{"x":58,"y":100,"t":80},{"x":105,"y":26,"t":164}]]},
+    {"sampleId":"frozen-tap","sourceGroupId":"frozen-tap","origin":"synthetic","split":"regression","participantId":"synthetic","sessionId":"frozen","deviceLabel":"manual coordinates","pointerType":"unknown","truthId":null,"targetId":"circle","strokes":[[{"x":80,"y":100,"t":0}]]}
+  ]
+}

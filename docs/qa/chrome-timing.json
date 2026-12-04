@@ -1,0 +1,46 @@
+{
+  "browser": "158.0.8127.108",
+  "channel": "chrome",
+  "viewport": "1280×720, DPR 1, headless",
+  "profile": "balanced",
+  "templates": 51,
+  "resample": 48,
+  "input": "seeded synthetic replay / native Chromium mouse events",
+  "engine": {
+    "warmup": 34,
+    "mixed": {
+      "count": 218,
+      "p50": 0.20000028610229492,
+      "p95": 2.4000000953674316,
+      "max": 2.8000001907348633
+    },
+    "ordered": {
+      "count": 206,
+      "p50": 0.20000028610229492,
+      "p95": 0.5,
+      "max": 0.7000002861022949
+    },
+    "pointCloud": {
+      "count": 12,
+      "p50": 2.5,
+      "p95": 2.8000001907348633,
+      "max": 2.8000001907348633
+    }
+  },
+  "ui": {
+    "warmup": 32,
+    "distinct": 204,
+    "compute": {
+      "count": 204,
+      "p50": 0.5,
+      "p95": 1.1000003814697266,
+      "max": 1.9000000953674316
+    },
+    "pointerUpToFrame": {
+      "count": 204,
+      "p50": 15.299999713897705,
+      "p95": 16.5,
+      "max": 17
+    }
+  }
+}

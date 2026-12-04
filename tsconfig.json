@@ -1,0 +1,8 @@
+{
+  "compilerOptions": {
+    "target": "ES2023", "module": "ESNext", "moduleResolution": "Bundler",
+    "strict": true, "jsx": "react-jsx", "noEmit": true, "skipLibCheck": true,
+    "types": ["node"], "paths": { "@gesture-lab/engine": ["./packages/gesture-engine/src/index.ts"] }
+  },
+  "include": ["apps", "packages", "scripts", "*.ts"]
+}
